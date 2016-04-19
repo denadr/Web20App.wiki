@@ -7,3 +7,4 @@ z.B. wer ist wo aktuell, Standortfreigabe
 * Einfaches Spiel durch Eingabe von Begriffen in einen online Chat, die durch Filterung bestimmte Reaktionen im Spiel verursachen (Bsp. Twitch plays Pokemon)
 * bike sharing
 * Community basierter (Facebook/Twitter) Stau, Sperrung und Blitzermelder.
+* lokale,dauerhafte, temporäre chaträume ähnlich wie bei IRC 
