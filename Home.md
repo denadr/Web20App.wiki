@@ -7,4 +7,4 @@ z.B. wer ist wo aktuell, Standortfreigabe
 * Einfaches Spiel durch Eingabe von Begriffen in einen online Chat, die durch Filterung bestimmte Reaktionen im Spiel verursachen (Bsp. Twitch plays Pokemon)
 * bike sharing
 * Community basierter (Facebook/Twitter) Stau, Sperrung und Blitzermelder.
-* lokale,dauerhafte, temporäre chaträume ähnlich wie bei IRC 
+* lokale,dauerhafte, temporäre chaträume ähnlich wie bei IRC (somit Mensa Chaträume, Vorlesung Chaträume usw.), jeder kann selber einen eröffnen und auch wieder schließen, dazu aber auch dauerhafte Räume anbieten - frei nach dem Thema back2roots
