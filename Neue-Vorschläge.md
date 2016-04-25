@@ -4,3 +4,5 @@ Wie wäre es, wenn wir eines der super Webmodelle wie Periscope, Twitch, Twitter
 Ich selber hatte mal ein kleines Uni-Projekt, wo wir versucht haben eine zentrale Musik-Suchseite zu bauen, welche die gängigen Free/Pay-Streaming-Anbieter abgesucht hat und die Ergebnisse auf einer neuen Seite ausgegeben hat.
 
 Beispiel: Suche nach Bruno Mars --> API Suchanfrage an Spotify, Deezer, Soundcloud, Google Music usw. und rückgabe der Suchergebnisse in Form eines Widgets. So kann die Musik direkt abgespielt werden. Ein Login bei einigen Anbietern ist vorausgesetzt. Hier könnte man über ein eigenes Seitenkonto vorher alle Logins hinterlegen bzw. die Konto verknüpfen. Ein weitere Gedanke war eine plattformübergreifende Playlist zu erstellen.
+
+Spontan fällt mir auch ein Business-Case ein. Registrieren sich Leute bei einen der Dienste, können wir Ref-Links nutzen um dort einen kleinen Betrag mit abzuknipsen. Außerdem lässt sich sicherlich personalisierte Werbung zu gesuchter Musik anzeigen.
