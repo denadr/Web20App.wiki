@@ -1,3 +1,5 @@
+Dokumente: https://www.dropbox.com/sh/47a66wz3fx4fy5d/AACTc5TjlwdU9eTW28gF6nkHa?dl=0
+
 # **Ideensammlung:**
 * **APP zur Kommunikation mit der Stadt um auf schöne Plätze hinzuweisen (Foto,GPS-Daten und Userbestätigung usw.)**
 * Check-Ins (Student-Life), einfacheres Treffen und organisieren von kleinen/kurzfristigen Treffen (Stadthafen, Mensa usw.)
