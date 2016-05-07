@@ -44,7 +44,7 @@ Sicherheitshalber solltet ihr nach dem hinzufügen eines neues Branches nochmal 
 
 # Arbeiten mit Git in Eclipse
 ## Pull
-Bevor ihr eure Arbeit an dem Branch beginnt macht ihr bitte immer zuerst mal ein '_Pull_':
+Bevor ihr eure Arbeit an dem Branch beginnt/fortsetzt macht ihr bitte immer zuerst mal ein '_Pull_':
 Dadurch wird der aktuelle Stand aus dem Remote-Branch auf euren lokalen Branch gezogen.
 ![](https://cloud.githubusercontent.com/assets/15142122/15094269/ca0612a0-149e-11e6-9a61-33d8a69dfb34.png)
 
