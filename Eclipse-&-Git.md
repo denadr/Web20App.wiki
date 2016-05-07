@@ -8,12 +8,16 @@ Hier haben wir alle nötigen Funktionen für die Webentwicklung (Java, JavaScrip
 # Git Repository Setup in Eclipse
 In Eclipse könnte ihr das Repository über Import einbinden:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094273/ca11c42e-149e-11e6-9cbc-60a1bc5decda.png)
+
 Dort könnt ihr 'Projects from Git' importieren:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094268/ca04eaa6-149e-11e6-95c9-33d3a66f373d.PNG)
+
 Dann für das initiale klonen des Remote Respository 'Clone URI' auswählen:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094262/c9ec888a-149e-11e6-8671-e423a3df3142.PNG)
 
+
 ![](https://cloud.githubusercontent.com/assets/15142122/15094272/ca0e704e-149e-11e6-91d8-00cf875856bb.PNG)
+
 
 # Arbeiten mit Git in Eclipse
 
