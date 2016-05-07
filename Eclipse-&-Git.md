@@ -17,12 +17,16 @@ Dann für das initiale klonen des Remote Respository '_Clone URI_' auswählen:
 
 Abschließend müsst ihr noch folgende URL etc. angeben. Bei der Authentication solltet ihr natürlich eure eigenen Account-Informationen von GitHub eintragen:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094272/ca0e704e-149e-11e6-91d8-00cf875856bb.PNG)
+
 Jetzt könnt ihr mit den weiteren Standardeinstellungen bis zum '_Finish_' durchklicken.
 
 Sicherheitshalber macht ihr jetzt mal bitte ein '_Pull_':
 ![](https://cloud.githubusercontent.com/assets/15142122/15094269/ca0612a0-149e-11e6-9a61-33d8a69dfb34.png)
 
 Ihr solltet nun mindestens den master-Branch in Eclipse sehen (je nach den weiteren Einstellungen beim importieren).
+
+## Hinzufügen weiterer Branches
+
 
 # Arbeiten mit Git in Eclipse
 
