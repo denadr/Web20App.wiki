@@ -29,6 +29,14 @@ Sicherheitshalber macht ihr jetzt mal bitte ein '_Pull_':
 Ihr solltet nun mindestens den master-Branch in Eclipse sehen (je nach den weiteren Einstellungen beim importieren).
 
 ## Hinzufügen weiterer Branches
+Da wir ja alle die Finger vom master-Branch lassen ;-) und Branches für die einzelnen Featurekomponenten erstellt haben, müsst ihr euch noch die Branches klonen, die eure Aufgaben betreffen. Dazu müsst ihr irritierenderweise zunächst auf '_New branch_':
+![](https://cloud.githubusercontent.com/assets/15142122/15094392/b6303bb2-14a2-11e6-9b8b-90ddcc244058.png)
+
+Geht ihr auf '_Select_', habt ihr dort die Möglichkeit einen Remote-Branch als Quelle zu wählen:
+![](https://cloud.githubusercontent.com/assets/15142122/15094270/ca0b8942-149e-11e6-9198-57a9d91a34f4.PNG)
+
+Als Name solltet ihr möglichst den Namen des Remote-Branches wählen:
+![](https://cloud.githubusercontent.com/assets/15142122/15094264/c9f22cae-149e-11e6-8437-8556b4015f10.PNG)
 
 
 # Arbeiten mit Git in Eclipse
