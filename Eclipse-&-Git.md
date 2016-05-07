@@ -58,7 +58,7 @@ Wenn ihr eure Arbeit beendet/unterbrecht, müsst ihr eure Änderungen/Commits au
 
 # Fehler und Probleme mit dem Git Repo
 ## Not Authorized
-Falls ihr mal einen Fehler bei der Konfiguration oder Arbeit an dem Repo einen Fehler '_not authorized_' erhalten solltet, kann ich auf diesen Beitrag verweisen:
+Falls ihr mal einen Fehler bei der Konfiguration oder Arbeit an dem Repo einen Fehler '_not authorized_' erhalten solltet, kann ich auf diesen Beitrag verweisen: http://stackoverflow.com/questions/14259265/egit-not-authorized
+Dort gibt es eine Antwort, die darauf hinweist in Eclipse unter '_Window->Preferences->_' folgendes '_Delete_' durchzuführen (Bei Steffen haben wir es so auch zum laufen bekommen).
 ![](https://cloud.githubusercontent.com/assets/15142122/15094266/c9f4f9f2-149e-11e6-926c-f64797a4507b.PNG)
 
-http://stackoverflow.com/questions/14259265/egit-not-authorized
