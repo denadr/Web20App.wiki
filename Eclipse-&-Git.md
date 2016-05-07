@@ -18,6 +18,9 @@ Dann für das initiale klonen des Remote Respository '_Clone URI_' auswählen:
 Abschließend müsst ihr noch folgende URL etc. angeben. Bei der Authentication solltet ihr natürlich eure eigenen Account-Informationen von GitHub eintragen:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094272/ca0e704e-149e-11e6-91d8-00cf875856bb.PNG)
 
+Dann nur noch '_Import existing Eclipse projects_' auswählen (hier steht jetzt ein Test Repo von mir drin, nicht irritieren lassen):
+![](https://cloud.githubusercontent.com/assets/15142122/15094265/c9f42450-149e-11e6-8cf7-c2c5ecf60080.png)
+
 Jetzt könnt ihr mit den weiteren Standardeinstellungen bis zum '_Finish_' durchklicken.
 
 Sicherheitshalber macht ihr jetzt mal bitte ein '_Pull_':
