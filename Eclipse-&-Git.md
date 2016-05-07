@@ -57,3 +57,8 @@ Wenn ihr eure Arbeit beendet/unterbrecht, müsst ihr eure Änderungen/Commits au
 ![](https://cloud.githubusercontent.com/assets/15142122/15094271/ca0be1e4-149e-11e6-87d8-c6e98e3b4eb9.png)
 
 # Fehler und Probleme mit dem Git Repo
+## Not Authorized
+Falls ihr mal einen Fehler bei der Konfiguration oder Arbeit an dem Repo einen Fehler '_not authorized_' erhalten solltet, kann ich auf diesen Beitrag verweisen:
+![](https://cloud.githubusercontent.com/assets/15142122/15094266/c9f4f9f2-149e-11e6-926c-f64797a4507b.PNG)
+
+http://stackoverflow.com/questions/14259265/egit-not-authorized
