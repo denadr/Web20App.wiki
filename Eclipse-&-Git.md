@@ -2,7 +2,8 @@
 Die Eclipse IDE könnt ihr von hier herunterladen: https://www.eclipse.org/downloads/
 
 Wählt dort bitte die EE Version aus:
-https://cloud.githubusercontent.com/assets/15142122/15094267/c9fd2a28-149e-11e6-8713-05119983d2c7.PNG
+![](https://cloud.githubusercontent.com/assets/15142122/15094267/c9fd2a28-149e-11e6-8713-05119983d2c7.PNG)
+
 # Git Repository Setup in Eclipse
 
 # Arbeiten mit Git in Eclipse
