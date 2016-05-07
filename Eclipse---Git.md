@@ -1,1 +1,5 @@
 # Eclipse Setup
+
+# Git Repository Setup in Eclipse
+
+# Arbeiten mit Git in Eclipse
