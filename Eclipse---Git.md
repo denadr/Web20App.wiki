@@ -4,4 +4,4 @@
 
 # Arbeiten mit Git in Eclipse
 
-# Fehler und Probleme mit Git
+# Fehler und Probleme mit dem Git Repo
