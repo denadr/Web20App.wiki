@@ -43,5 +43,17 @@ Jetzt könnt ihr bei '_Team->Switch To...->_' (s.o.) in der Liste zwischen euren
 Sicherheitshalber solltet ihr nach dem hinzufügen eines neues Branches nochmal ein '_Pull_' machen.
 
 # Arbeiten mit Git in Eclipse
+## Pull
+Bevor ihr eure Arbeit an dem Branch beginnt macht ihr bitte immer zuerst mal ein '_Pull_':
+Dadurch wird der aktuelle Stand aus dem Remote-Branch auf euren lokalen Branch gezogen.
+![](https://cloud.githubusercontent.com/assets/15142122/15094269/ca0612a0-149e-11e6-9a61-33d8a69dfb34.png)
+
+## Commit
+Ein Commit ist die kommentierte Änderung in eurem lokalen Branch (noch keine Änderung im Remote-Branch!). Nach kleineren, logischen Arbeitsschritten könnt ihr so also die Schritte aufzeichnen, jeder Commit kennt seine alte Version, die bearbeitet Version und die Differenz. (Das ist auch eine hervorragende Möglichkeit, seine Änderungen noch einmal nachzuverfolgen, wenn man etwas kaputt gespielt hat ;-))
+![](https://cloud.githubusercontent.com/assets/15142122/15094263/c9ee8b26-149e-11e6-9532-ac08cb86a1a3.png)
+
+## Push
+Wenn ihr eure Arbeit beendet/unterbrecht, müsst ihr eure Änderungen/Commits auf den Remote-Branch pushen, um diesen zu aktualisieren (oder auch sicherheitshalber alle paar Minuten, falls andere Mitstreiter gleichzeitig arbeiten). Dazu müsst ihr also mindestens ein Commit gemacht haben.
+![](https://cloud.githubusercontent.com/assets/15142122/15094271/ca0be1e4-149e-11e6-87d8-c6e98e3b4eb9.png)
 
 # Fehler und Probleme mit dem Git Repo
