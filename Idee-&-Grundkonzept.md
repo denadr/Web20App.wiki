@@ -1,6 +1,6 @@
 # Idee
 
-* Musiksuchseite mit Filtern, basierend auf den freien Streaming-Anbietern **Spotify** und **Soundcloud**
+* Musiksuchseite (mit Filtern), basierend auf den freien Streaming-Anbietern **Spotify** und **Soundcloud**
 * Speicherung von Anbieterübergreifenden Playlisten für Nutzer
 * Sharing der eigenen Playlisten auf **Facebook** und **Twitter**
 * Suche via Sounderkennung (wie **Shazam**)
@@ -42,12 +42,26 @@ Hier mal eine oberflächliche Beschreibung der unabhängigen Feature Komponenten
 
 ### UI
 
+Mehr als den obigen Prototyp haben wir leider noch nicht. 
+Wir bräuchten in jedem Fall noch so etwas wie Seiten für _Sign in/up_ und eine Lösung für die Anzeige der Playlisten. Gut wäre auch eine _Account-Settings_ Seite.
+
 ### Accounts
+
+Für unsere Anwendung wollen wir eine Nutzerverwaltung bereitstellen.
+Dazu müssen verschiedene Nutzer angelegt werden können. Diese Nutzer können wir in unserer Datenbank hinterlegen. Besondere Aufmerksamkeit gilt hier der verschlüsselten Speicherung der Passwörter.
 
 ### Storage
 
+Für die Zuordnung von Playlisten zu Nutzern müssen die Playlisten und Songs in der Datenbank abgelegt und relational mit den Nutzern verknüpt werden.
+
 ### SocialAPI
+
+Über dieses Feature wollen wir Playlisten auf Facebook posten oder twittern. Wir benötigen also eine Anbindung an diese Dienste. (Für diese Stelle müssen wir uns noch detailliertere Gedanken bzgl. der notwendigen Konten machen)
 
 ### MusicAPI
 
+Über diese Schnittstelle sollen Sucheingaben auf Spotify und SoundCloud angefragt und entsprechende Resultate zurück geliefert werden. Diese benötigen wie als Widgets.
+
 ### MusicAnalysis
+
+Nach der Aufnahme eines kurzen Audio-Abschnitts mithilfe des Geräte internen Mikrofons muss die Aufnahme analysiert werden und anschließend die Suche mit dem Ergebnis gestartet werden.
