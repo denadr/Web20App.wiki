@@ -2,6 +2,8 @@
 
 http://web20app.azurewebsites.net/ 
 
+Diese wird momentan aus dem develop-Branch deployed.
+
 # SQL Server
 
 **Name**: web20appserver.database.windows.net
