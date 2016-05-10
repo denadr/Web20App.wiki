@@ -58,10 +58,73 @@ Für die Zuordnung von Playlisten zu Nutzern müssen die Playlisten und Songs in
 
 Über dieses Feature wollen wir Playlisten auf Facebook posten oder twittern. Wir benötigen also eine Anbindung an diese Dienste. (Für diese Stelle müssen wir uns noch detailliertere Gedanken bzgl. der notwendigen Konten machen)
 
+**Beispielszenario**:
+
+**1.** Der Nutzer betätigt einen Sharebutton um eine Playlist zu teilen -> Übergabe der Playlist
+
+**2.** Aufruf der APIs (Facebook, Twitter) zum verfassen eines Posts/Tweets mit der Playlist als Inhalt
+
 ### MusicAPI
 
-Über diese Schnittstelle sollen Sucheingaben auf Spotify und SoundCloud angefragt und entsprechende Resultate zurück geliefert werden. Diese benötigen wie als Widgets.
+Über diese Schnittstelle sollen Sucheingaben auf Spotify und SoundCloud angefragt und entsprechende Resultate zurück geliefert werden. Diese benötigen wir als Widgets.
+
+**Beispielszenario**:
+
+**1.** Die Suche wird durch Übergabe eines Searchquery (string) gestartet
+
+**2.** Aufruf der APIs (Spotify, SoundCloud) mit dem Suchstring.
+
+**3.** Rückgabe der erhaltenen Widgets (möglicherweise auf die ersten X Elemente beschränkt)
 
 ### MusicAnalysis
 
-Nach der Aufnahme eines kurzen Audio-Abschnitts mithilfe des Geräte internen Mikrofons muss die Aufnahme analysiert werden und anschließend die Suche mit dem Ergebnis gestartet werden.
+Nach der Aufnahme eines kurzen Audio-Abschnitts mithilfe des Geräte internen Mikrofons muss die Aufnahme analysiert werden und anschließend die Suche mit dem Ergebnis mittels _MusicAPI_ gestartet werden.
+
+**Beispielszenario**:
+
+**1.** Der Nutzer betätigt den Aufnahme-Button -> Ansteuerung der Hardware (Mikrofon) zum Starten der Aufnahme
+
+Ab hier gibt es zwei Möglichkeiten, je nachdem, was die gewählte API zur Analyse bereitstellt:
+
+**2a.** Der Nutzer betätigt den Aufnahme-Button -> Ansteuerung der Hardware (Mikrofon) zum Stoppen der Aufnahme
+
+**3a.** Analyse der Audioaufnahme
+
+(falls die API die Möglichkeit zur Analyse eines Live-Streams bietet)
+
+**2b.** Analyse durch Übergabe des Aufnahme-Streams (aus dem Mikro) an die API
+
+**3b.** Ansteuerung der Hardware (Mikrofon) zum Stoppen der Aufnahme
+
+**4.** Suchen des Ergebnisses aus der Analyse
+
+# Zuständigkeiten
+
+* Verwaltung: Dennis A.
+   * GitHub Repository
+   * Azure Website
+   * Azure SQL Server
+   * Azure SQL Database
+
+* Business Plan: Tobias
+   * Business Case
+   * Use Case
+   * Zielgruppen
+   * Kostenübersicht
+   * Portalanalyse
+   * ToS analysiert
+   * UX/UI
+   * Markteintritt
+   * Marktanalyse
+   * Finanzierung
+   * Wertschöpfung
+   * Wie mache ich Geld damit?
+
+### Features
+
+* UI: Steffen & Dennis A.
+* Accounts: Lars & Dennis A.
+* Storage: Stefan (& Dennis A.)
+* SocialAPI: Clemens
+* MusicAPI: Steffen
+* MusicAnalysis: Dennis W.
