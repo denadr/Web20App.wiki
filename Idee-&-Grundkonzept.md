@@ -1,17 +1,53 @@
 # Idee
 
-* Musiksuchseite mit Filtern, basierend auf den freien Streaming-Anbietern **Spotify **und **Soundcloud**
+* Musiksuchseite mit Filtern, basierend auf den freien Streaming-Anbietern **Spotify** und **Soundcloud**
 * Speicherung von Anbieterübergreifenden Playlisten für Nutzer
 * Sharing der eigenen Playlisten auf **Facebook** und **Twitter**
 * Suche via Sounderkennung (wie **Shazam**)
 
 # 1. UI Prototyp
 
+Der erste Prototyp stellt eine Standard-Suchseite dar, in welcher nach Musik gesucht und die Ergebnisse von Spotify und Soundcloud nebeneinander aufgelistet werden. Die Suche kann auch über die Aufnahme und anschließender Musikanalyse angestoßen werden. Über das Hamburger-Menü kann der Nutzer möglicherweise seine Playlisten einsehen und diese teilen.
 
-
-# Feature Komponenten
-
-
+![](https://cloud.githubusercontent.com/assets/15142122/15152188/a13fad8a-16d4-11e6-93d2-eeeed77592e4.PNG)
 
 # Grobe Anwendungs-Architektur
 
+Das Zusammenspiel der Komponenten soll folgendermaßen aufgebaut sein:
+
+![](https://cloud.githubusercontent.com/assets/15142122/15152189/a140bf04-16d4-11e6-8433-13f4b38bcfa5.PNG)
+
+Von der UI-Komponente werden Events (wie z.B. ein Klick auf einen Button o.Ä.) an einen Controller delegiert. Dieser Controller entscheidet, was dann geschehen soll. Dazu greift er auf die Business Logic und Datenbanken zurück. Nach der Ausführung entsprechender Logik werden UI-Elemente möglicherweise mit neuen Werten aktualisiert (z.B. nach dem Hinzufügen eines neuen Liedes zu einer Playlist durch den Nutzer).
+
+# Feature Komponenten & Branching
+
+Mit Hilfe der Architektur (Separation of Concerns) können wir in kleineren Gruppen an unabhängigen Features arbeiten. Wir haben die Features in folgende klassifiziert (mehr zu den einzelnen Komponenten weiter unten):
+
+* UI
+* Accounts
+* Storage
+* SocialAPI
+* MusicAPI
+* MusicAnalysis
+
+## Branching
+
+Für unseren Workflow verwenden wir für jede Komponente einen eigenen Branch. Auf diesen Branches können die Teams ohne Konflikt-Gefahr einzelne Features implementieren. Nach der Umsetzung einer Komponente können wir den Feature-Branch zurück auf unseren _develop_-Branch mergen. Auf dieser Ebene können wir dann den Controller implementieren, welcher die einzelnen Features verwendet und aufruft. Der _master_-Branch dient zur Speicherung der aktuellsten lauffähigen Version der Anwendung (Haben wir eine Arbeitsphase abgeschlossen und Bearbeiten anschließend neue Features o.Ä., von denen wir noch nicht wissen, ob es fehlerfrei funktioniert, brauchen wir auf diese Weise nicht die lauffähige Version zerstören):
+
+![](https://cloud.githubusercontent.com/assets/15142122/15152190/a141e8b6-16d4-11e6-907c-aab98ac96d84.PNG)
+
+## Feature Komponenten
+
+Hier mal eine oberflächliche Beschreibung der unabhängigen Feature Komponenten.
+
+### UI
+
+### Accounts
+
+### Storage
+
+### SocialAPI
+
+### MusicAPI
+
+### MusicAnalysis
