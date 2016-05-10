@@ -50,9 +50,37 @@ Wir bräuchten in jedem Fall noch so etwas wie Seiten für _Sign in/up_ und eine
 Für unsere Anwendung wollen wir eine Nutzerverwaltung bereitstellen.
 Dazu müssen verschiedene Nutzer angelegt werden können. Diese Nutzer können wir in unserer Datenbank hinterlegen. Besondere Aufmerksamkeit gilt hier der verschlüsselten Speicherung der Passwörter.
 
+**Beispielszenario Sign up**:
+
+**1.** Nutzer gibt Credentials ein (Username, Passwort, Mail) oder meldet sich mit Facebook/Twitter/Spotify/SoundCloud an
+
+**2.** Prüfen auf Duplikate des Nutzers in der Datenbank
+
+**3.** Falls nicht vorhanden: Speichern der neuen Nutzer-Credentials in der Datenbank
+
+**Beispielszenario Sign in**:
+
+**1.** Nutzer gibt Username + Passwort oder Mail + Passwort ein
+
+**2.** Suchen eines zugehörigen Eintrags in der Datenbank
+
+**3.** Falls vorhanden und Passwort korrekt: Login und anpassen des UIs an die Nutzerinformationen (Playlisten etc.)
+
 ### Storage
 
 Für die Zuordnung von Playlisten zu Nutzern müssen die Playlisten und Songs in der Datenbank abgelegt und relational mit den Nutzern verknüpt werden.
+
+**Beispielszenario Hinzufügen**:
+
+**1.** Nutzer betätigt Button zum anlegen einer neuen Playlist oder Hinzufügen eines Songs zu einer bestehenden Playlist
+
+**2.** Speichern der erforderlichen Daten in neuen Einträgen und Relationen in der Datenbank
+
+**Bespielszenario Löschen**:
+
+**1.** Nutzer betätigt Button zum Löschen einer Playlist oder dem Song aus einer Playlist
+
+**2.** Finden und Entfernen der erforderlichen Einträge und Relationen in der Datenbank
 
 ### SocialAPI
 
