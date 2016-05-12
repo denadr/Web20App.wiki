@@ -1,12 +1,14 @@
 # Website
 
-master-Branch:
+**master**-Branch:
 
 http://web20app.azurewebsites.net/Web20 
 
-develop-Branch:
+**develop**-Branch:
 
 http://web20app-dev.azurewebsites.net/Web20 
+
+**Notiz**: Momentan habe ich das _Continuous Deployment_ noch nicht am laufen. Das _Publishing_ muss ich daher noch manuell machen.
 
 # SQL Server
 
