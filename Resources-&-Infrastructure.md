@@ -1,8 +1,12 @@
 # Website
 
-http://web20app.azurewebsites.net/ 
+master-Branch:
 
-Diese wird momentan aus dem develop-Branch deployed.
+http://web20app.azurewebsites.net/Web20 
+
+develop-Branch:
+
+http://web20app-dev.azurewebsites.net/Web20 
 
 # SQL Server
 
