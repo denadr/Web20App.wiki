@@ -1,4 +1,4 @@
-Zusammenfassung
+# Zusammenfassung
 * Name des zukünftigen Unternehmens?
 * Name(n) des/der Gründer(s)?
 * Wie lautet Ihre Geschäftsidee?
@@ -13,12 +13,12 @@ Zusammenfassung
 * Welchen Risiken ist Ihr Vorhaben ausgesetzt?
 * Wann wollen Sie mit Ihrem Vorhaben starten?
 
-Geschäftsidee
+# Geschäftsidee
 * Was ist der Zweck Ihres Vorhabens?
 * Was ist das Besondere an Ihrer Geschäftsidee?
 * Was ist Ihr kurz- und langfristiges Unternehmensziel?
 
-Produkt / Dienstleistungen
+# Produkt / Dienstleistungen
 * Welches Produkt/welche Leistung wollen Sie herstellen bzw. verkaufen?
 * Was ist das Besondere an Ihrem Angebot?
 * Start der Produktion/Dienstleistung?
@@ -26,7 +26,7 @@ Produkt / Dienstleistungen
 * Welche Voraussetzungen müssen bis zum Start noch erfüllt werden?
 * Wann kann das Produkt vermarktet werden?
 * Welche gesetzlichen Formalitäten (z. B. Zulassungen, Genehmigungen) sind zu erledigen?
-Für entwicklungsintensive Vorhaben:
+## Für entwicklungsintensive Vorhaben:
 * Welche Entwicklungsschritte sind für Ihr Produkt noch notwendig?
 * Wann kann eine Null-Serie aufgelegt werden?
 * Wer führt das Testverfahren durch?
@@ -35,8 +35,8 @@ Für entwicklungsintensive Vorhaben:
 * Welche Patent- oder Gebrauchsmusterschutzrechte besitzen Sie bzw. haben Sie beantragt?
 * Wie könnten sich die technologischen Möglichkeiten im Idealfall entwickeln?
 
-Marktübersicht
-Kunden
+# Marktübersicht
+## Kunden
 * Wer sind Ihre Kunden?
 * Wo sind Ihre Kunden?
 * Wie setzen sich die einzelnen Kundensegmente zusammen (z. B. Alter, Geschlecht, Einkommen, Beruf, Einkaufsverhalten, Privat- oder Geschäftskunden)?
@@ -44,36 +44,36 @@ Kunden
 * Welches kurz- und langfristige Umsatzpotenzial ist damit verbunden?
 * Sind Sie von wenigen Großkunden abhängig?
 * Welche Bedürfnisse/Probleme haben Ihre Kunden?
-Konkurrenz
+## Konkurrenz
 * Gibt es andere Entwicklungen in „Ihrer“ Richtung?
 * Wer sind Ihre Konkurrenten?
 * Was kosten Ihre Produkte bei der Konkurrenz?
 * Welches sind die größten Stärken und Schwächen Ihrer Konkurrenten?
 * Welche Schwächen hat Ihr Unternehmen gegenüber Ihrem wichtigsten Konkurrenten?
 * Wie können Sie diesen Schwächen begegnen?
-Standort
+## Standort
 * Wo bieten Sie Ihr Angebot an?
 * Warum haben Sie sich für diesen Standort entschieden?
 * Welche Nachteile hat der Standort?
 * Wie können Sie diese Nachteile ausgleichen?
 * Wie wird sich der Standort zukünftig entwickeln?
 
-Marketing
-Preis
+# Marketing
+## Preis
 * Welche Preisstrategie verfolgen Sie und warum?
 * Zu welchem Preis wollen Sie Ihr Produkt/Ihre Leistung anbieten?
 * Welche Kalkulation liegt diesem Preis zugrunde?
-Vertrieb
+## Vertrieb
 * Welche Absatzgrößen steuern Sie in welchen Zeiträumen an?
 * Welche Zielgebiete steuern Sie an?
 * Welche Vertriebspartner werden Sie nutzen?
 * Welche Kosten entstehen durch den Vertrieb?
-Werbung
+## Werbung
 * Wie erfahren Ihre Kunden von Ihrem Produkt/Ihrer Dienstleistung?
 * Welche Werbemaßnahmen planen Sie wann?
 
-Unternehmensorganisation
-Gründerpersönlichkeit/Gründerteam/Mitarbeiter
+# Unternehmensorganisation
+## Gründerpersönlichkeit/Gründerteam/Mitarbeiter
 * Welche Qualifikation/Berufserfahrungen und ggf. Zulassungen haben Sie?
 * Über welche Branchenkenntnisse verfügen Sie?
 * Über welche kaufmännischen Kenntnisse verfügen Sie?
@@ -81,40 +81,40 @@ Gründerpersönlichkeit/Gründerteam/Mitarbeiter
 * Welche Defizite gibt es? Wie werden sie ausgeglichen?
 * Wer ist für was zuständig?
 * Wann wollen Sie erste Mitarbeiter einstellen?
-Rechtsform
+## Rechtsform
 * Für welche Rechtsform haben Sie sich entschieden und aus welchen Gründen?
 
-Chancen und Risiken
+## Chancen und Risiken
 * Welches sind die drei größten Chancen, die die weitere Entwicklung Ihres Unternehmens positiv beeinflussen könnten.
 * Welches sind die drei wichtigsten Probleme, die eine positive Entwicklung Ihres Unternehmens behindern könnten.
 
-Finanzierung
-Kapitalbedarfs- / Investitionsplan
+# Finanzierung
+## Kapitalbedarfs- / Investitionsplan
 * Wie hoch ist der Gesamtkapitalbedarf für Anschaffungen und Vorlaufkosten für Ihren Unternehmensstart
 Lebenshaltungskosten
 * Wie hoch sind Ihre monatlichen/jährlichen Lebenshaltungskosten?
 * Wie hoch muss Ihre Reserve für unvorgesehene Ereignisse sein (Krankheit, Unfall)?
-Finanzierungsplan
+## Finanzierungsplan
 * Wie hoch ist Ihr Eigenkapitalanteil?
 * Welche Sicherheiten können Sie einsetzen?
 * Wie hoch ist Ihr Fremdkapitalbedarf?
 * Welche Förderprogramme könnten für Sie in Frage kommen?
 * Welche Beteiligungskapitalgeber könnten für Sie in Frage kommen?
 * Können sie bestimmte Objekte leasen? Zu welchen Konditionen?
-Liquiditätsplan
+## Liquiditätsplan
 * Wie hoch schätzen Sie die monatlichen Kosten (Material, Personal, Miete u.a.)?
 * Wie hoch schätzen Sie die Investitionskosten, verteilt auf die ersten zwölf Monate?
-Ertragsvorschau/Rentabilitätsrechnung
+## Ertragsvorschau/Rentabilitätsrechnung
 * Wie hoch schätzen Sie den Umsatz für die nächsten zwei Jahre?
 * Wie hoch schätzen Sie die Kosten für die nächsten zwei Jahre?
 * Wie hoch schätzen Sie den Gewinn für die nächsten zwei Jahre?
 
-Mentor aus der Wissenschaft
+# Mentor aus der Wissenschaft
 * Wer kann Sie bei der Ausarbeitung Ihrer Idee wissenschaftlich beraten?
 * Wer hat das notwendige Know-How um Ihre Idee zu prüfen?
 * Bitte vom Mentor ein Unterstützungsschreiben für Ihre Ideenskizze beifügen
 
-Mentor aus der Wirtschaft
+# Mentor aus der Wirtschaft
 * Wer kann Sie bei der Ausarbeitung Ihrer Idee wirtschaftlich beraten?
 * Wer hat das richtige Netzwerk/ Kontakte in der Branche?
 * Bitte vom Mentor ein Unterstützungsschreiben für Ihre Ideenskizze beifügen
