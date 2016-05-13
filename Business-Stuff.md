@@ -1,4 +1,4 @@
-1.	Zusammenfassung
+Zusammenfassung
 * Name des zukünftigen Unternehmens?
 * Name(n) des/der Gründer(s)?
 * Wie lautet Ihre Geschäftsidee?
