@@ -3,7 +3,29 @@ Die Eclipse IDE könnt ihr von hier herunterladen: https://www.eclipse.org/downl
 
 Wählt dort bitte die EE Version aus:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094267/c9fd2a28-149e-11e6-8713-05119983d2c7.PNG)
+
 Hier haben wir alle nötigen Funktionen für die Webentwicklung (Java, JavaScript, HTML, CSS, Git etc.)
+
+## Tomcat
+Damit ihr das Web-Projekt in Eclipse auch lokal auf eurem Rechner ausführen und testen könnt, benötigt ihr noch eine lokale Serverinstanz. In Azure ist für unsere Web App ein Tomcat 8 hinterlegt, daher würde ich auch diesen für das lokale Testen empfehlen. Den Download gibt es hier: https://tomcat.apache.org/download-80.cgi
+
+Nach der Installation müsst ihr Eclipse noch von der Existenz eures lokalen berichten ;)
+
+Ihr könnt unter _Window_ -> _Preferences_ eine neue _Server Runtime Environment_ anlegen:
+
+![](https://cloud.githubusercontent.com/assets/15142122/15269735/106bface-1a09-11e6-8bc7-c61eb96ef8dc.PNG)
+
+Anschließend _Apache Tomcat v8.0_ auswählen und auf _Next_:
+
+![](https://cloud.githubusercontent.com/assets/15142122/15269731/0bc031c0-1a09-11e6-8d9b-ec00a5408cef.PNG)
+
+Hier braucht ihr nur noch den Pfad angeben, in den euer Tomcat installiert wurde und anschließend _Finish_ klicken:
+
+![](https://cloud.githubusercontent.com/assets/15142122/15269732/0bda8778-1a09-11e6-8809-369aa990e875.PNG)
+
+Nach der erfolgreichen Konfiguration könnt ihr das Projekt nun direkt lokal starten:
+
+![](https://cloud.githubusercontent.com/assets/15142122/15269739/465fabda-1a09-11e6-91a6-c1ffe57d42b0.png)
 
 # Git Repository Setup in Eclipse
 In Eclipse könnte ihr das Repository über Import einbinden:
