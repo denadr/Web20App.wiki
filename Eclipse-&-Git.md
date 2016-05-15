@@ -27,6 +27,12 @@ Nach der erfolgreichen Konfiguration könnt ihr das Projekt nun direkt lokal sta
 
 ![](https://cloud.githubusercontent.com/assets/15142122/15269739/465fabda-1a09-11e6-91a6-c1ffe57d42b0.png)
 
+### Browser Refresh
+
+In Web-Projekten in Eclipse werden Resourcen-Dateien wie *.js, *.css etc. nicht automatisch nach Änderungen in eurem integrierten Browser nachgeladen. Falls das auftreten sollte, könnt ihr die Änderungen in der Browser-Instanz aktualisieren (Clean des Projekts oder Tomcat bringt hier nichts, da der Browser in Eclipse diese Dateien cached):
+
+![](https://cloud.githubusercontent.com/assets/15142122/15277176/9250393a-1afc-11e6-8ff8-8cb178c29be7.PNG)
+
 # Git Repository Setup in Eclipse
 In Eclipse könnte ihr das Repository über Import einbinden:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094273/ca11c42e-149e-11e6-9cbc-60a1bc5decda.png)
