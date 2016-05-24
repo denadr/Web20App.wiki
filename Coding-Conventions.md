@@ -185,7 +185,7 @@ In der API befindet sich in diesem einfachen Beispiel nur eine Funktion, welche 
 Eine mögliche Struktur des gesamten Projekts könnte dann ansatzweise folgendermaßen aussehen:
 
     > Web20
-        > Deployment Descriptor
+        > Deployment Descriptor: Web20
         > JAX-WS Web Services
         > Java Resources
             > src
