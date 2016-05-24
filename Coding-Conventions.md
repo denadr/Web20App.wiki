@@ -20,11 +20,17 @@ Im _Backend_ befindet sich die eigentliche Funktionalität (Aufrufe von APIs der
 
 ## Plain Examples
 
+Zur Verdeutlichung des Umsetzungsvorschlag zunächst noch zwei kleine Beispiele.
+
 ### Example 1: Greeting
+
+Zunächst mal ein klassisches _Hello World_.
 
 
 
 ### Example 2: Spotify
+
+Hier noch ein etwas anwendungsnäheres Beispiel (Spotify Search).
 
 
 
