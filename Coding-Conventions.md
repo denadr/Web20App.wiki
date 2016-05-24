@@ -190,7 +190,7 @@ Eine mögliche Struktur des gesamten Projekts könnte dann ansatzweise folgender
         > Java Resources
             > src
                 > rest.services
-                    > DatabaseService
+                    > DatabaseService.java
                     ...
         > JavaScript Resources
         > build
