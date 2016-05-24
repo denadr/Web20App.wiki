@@ -26,13 +26,72 @@ Zur Verdeutlichung des Umsetzungsvorschlag zunächst noch zwei kleine Beispiele.
 
 Zunächst mal ein klassisches _Hello World_.
 
+**UI**
 
+Die Page definiert ein einfaches Eingabefeld (zur Eingabe eines Namens) und einen Button für die Begrüßung.
+Im Header werden der Style und die benötigen Quelldateien referenziert.
+
+`page1.html` :
+
+    <head>
+        ...
+        <!-- Reference corresponding style sheet -->
+        <link rel="stylesheet" href="page1.css">
+
+        <!-- Include local API files -->
+        <script src="SomeAPI/greet.js"></script>
+        <!-- Include corresponding Code-Behind file -->
+        <script src="page1.js"></script>
+    </head>
+    <body>
+	<h1>Greetings</h1>
+	
+	<input id="input" type="text"></input>
+	<button onclick="greetMe_click()">Greet me</button>
+	<p id="output"></p>
+    </body>
+
+Der zugehörige Style färbt hier bloß die Überschrift rot.
+
+`page1.css` :
+
+    h1
+    {
+	    color : red;
+    }
+
+**Code Behind**
+
+Im der zugehörigen Quelldatei der Seite ist die Funktion definiert, welche bei Klick des Buttons aufgerufen wird.
+
+`page1.js`
+
+    function greetMe_click()
+    {
+	    // Collect parameters
+	    var name = document.getElementById("input").value;
+	
+	    // Execute backend logic
+	    var result = greetMe(name);
+	
+	    // Update UI
+	    document.getElementById("output").innerHTML = result;
+    }
+
+Zuerst werden die Parameter aus der Page ausgelesen (Name), anschließend die Funktion der API aufgerufen und die Page wieder mit dem Ergebnis aktualisiert.
+
+**Backend**
+
+In der API befindet sich in diesem einfachen Beispiel nur eine Funktion, welche aus dem Eingabenamen eine Begrüßung formuliert und zurück gibt.
+
+`greet.js`
+
+    function greetMe(name)
+    {
+	    return "Hello, " + name + "!";
+    }
 
 ### Example 2: Spotify
 
 Hier noch ein etwas anwendungsnäheres Beispiel (Spotify Search).
-
-
-
-# Project Structure
 
