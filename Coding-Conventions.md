@@ -1,4 +1,4 @@
-So langsam kommen wir an den Punkt, an dem wir das UI mit der Logik verknüpfen können/müssen. Ich habe mir für eine einfache und strukturierte Zusammenarbeit simple Konventionen überlegt. Da ich keine Erfahrung mit Web-Projekten in JavaScript habe, stellt das nur eine sehr oberflächlich gehaltene und anfängerhafte Struktur des Codes dar ;-) Falls jemand Verbesserungen/Erweiterung oder Kritik äußern möchte, sei er herzlich dazu eingeladen, sein Wissen zu teilen :-)
+So langsam kommen wir an den Punkt, an dem wir das UI mit der Logik verknüpfen können/müssen. Ich habe mir für eine einfache und strukturierte Zusammenarbeit simple Konventionen überlegt. Da ich keine Erfahrung mit Web-Projekten in JavaScript habe, stellt das nur eine sehr oberflächlich gehaltene und anfängerhafte Struktur des Codes dar, welche eher aus klassischer Desktop- und App-Entwicklung angeregt wurden ;-) Falls jemand Verbesserungen/Erweiterung oder Kritik äußern möchte, sei er herzlich dazu eingeladen, sein Wissen zu teilen :-)
 
 # Code Structure
 
