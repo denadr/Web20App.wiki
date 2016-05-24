@@ -95,3 +95,87 @@ In der API befindet sich in diesem einfachen Beispiel nur eine Funktion, welche 
 
 Hier noch ein etwas anwendungsnäheres Beispiel (Spotify Search).
 
+**UI**
+
+Die Page definiert ein einfaches Eingabefeld (zur Eingabe eines Query) und einen Button für die Suche.
+
+`page2.html` :
+
+    <head>
+        ...
+        <!-- Include external api source files (jQuery) -->
+        <script src="http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.12.2.min.js"></script>
+        <!-- Include local api source files (Spotify) -->
+        <script src="SomeAPI/spotify.js"></script>
+        <!-- Include Code-Behind source file -->
+        <script src="page2.js"></script>
+    </head>
+    <body>
+	    <h1>Spotify Search</h1>
+	
+	    <input type="text" id="query"/>
+	    <button type="button" onclick="searchSpotify_click()">Search Spotify</button>
+	    <div id="results"></div>
+    </body>
+
+Den Style habe ich hier jetzt mal ausgeschlossen.
+
+**Code Behind**
+
+Im der zugehörigen Quelldatei der Seite ist die Funktion definiert, welche bei Klick des Buttons aufgerufen wird.
+
+`page2.js`
+
+    function searchSpotify_click()
+    {
+	    // Collect parameters
+	    var query = $("'query").val();
+	
+	    // Define refresh callback
+	    var refreshUI = function(resultUris)
+	    {
+		    var html = "<table>";
+		    for (var n = 0; n < resultUris.length; n++)
+		    {
+			    html += "<tr><td><iframe src=\"https://embed.spotify.com/?uri=" + resultUris[n] + "\" frameborder=\"0\"></iframe></td></tr>";
+		    }
+		    html += "</table>"
+		
+		    $("#results").html(html);
+	    }
+	
+	    // Execute backend logic
+	    searchSpotify(query, refreshUI);
+    }
+
+Zuerst werden die Parameter aus der Page ausgelesen (Query), anschließend eine Callback-Funktion zur Aktualisierung des UIs mit den Ergebnisdaten definiert und abschließend die API aufgerufen.
+
+**Backend**
+
+In der API befindet sich in diesem einfachen Beispiel nur eine Funktion, welche mit dem erhaltenen Query eine Suche bei Spotify mittels AJAX-Request startet. Nach einer erfolgreichen Anfrage werden die Rohdaten aus der Response aufgearbeitet und der übergebene Callback mit den relevanten Ergebnissen aufgerufen.
+
+`spotify.js`
+
+    function searchSpotify(query, callback)
+    {
+	    $.ajax(
+	    {
+		    url : "https://api.spotify.com/v1/search",
+		    data :
+		    {
+			    q : query,
+			    type : 'track'
+		    },
+		    success : function(response)
+		    {
+			    var results = [];
+			    for (var n = 0; n < response.tracks.items.length; n++)
+			    {
+				    results[n] = response.tracks.items[n].uri;
+			    }
+			
+			    // Call the callback to refresh the UI
+			    callback(results);
+		    }
+	    });
+    }
