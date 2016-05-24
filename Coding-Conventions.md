@@ -179,3 +179,41 @@ In der API befindet sich in diesem einfachen Beispiel nur eine Funktion, welche 
 		    }
 	    });
     }
+
+# Project Structure
+
+Eine mögliche Struktur des gesamten Projekts könnte dann ansatzweise folgendermaßen aussehen:
+
+    > Web20
+        > Deployment Descriptor
+        > JAX-WS Web Services
+        > Java Resources
+            > src
+                > rest.services
+                    > DatabaseService
+                    ...
+        > JavaScript Resources
+        > build
+        > Web Content
+            > Database
+                database.js
+            > META-INF
+            > MusicAnalysis
+                ...
+            > MusicAPI
+                deezer.js
+                soundcloud.js
+                spotify.js
+            > SocialAPI
+                facebook.js
+                twitter.js
+            > WEB-INF
+                > lib
+                web.xml
+            loginPage.css
+            loginPage.html
+            loginPage.js
+            searchPage.css
+            searchPage.html
+            searchPage.js
+            ...
