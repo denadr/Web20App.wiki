@@ -35,3 +35,13 @@ Server: web20appserver.database.windows.net,1433 \r\nSQL Database: Web20AppDatab
 **JDBC** (Java Database Connectivity):
 
 jdbc:sqlserver://web20appserver.database.windows.net:1433;database=Web20AppDatabase;user=Web20App@web20appserver;password={your_password_here};encrypt=true;trustServerCertificate=false;hostNameInCertificate=*.database.windows.net;loginTimeout=30;
+
+# Test Data
+
+## User
+
+![](https://cloud.githubusercontent.com/assets/15142122/16186783/bd0071d6-36cc-11e6-820a-0f8f62d0a70c.PNG)
+
+## Playlists
+
+![](https://cloud.githubusercontent.com/assets/15142122/16186780/bccf0aba-36cc-11e6-83d6-5d2756701f78.PNG)
