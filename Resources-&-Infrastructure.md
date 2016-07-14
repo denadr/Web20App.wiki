@@ -10,6 +10,8 @@ http://web20app-dev.azurewebsites.net/Web20
 
 **Notiz**: Momentan habe ich das _Continuous Deployment_ noch nicht am laufen. Das _Publishing_ muss ich daher noch manuell machen.
 
+**Bemerkung**: Seit wir unsere Website auf HTTPS mit einem lokal, privat generierten Sicherheitszertifikat umgestellt haben, funktioniert das Publishing auf Azure nicht mehr. Dazu benötigen wir dann einen Key einer offiziellen Zertifizierungsstelle.
+
 # SQL Server
 
 **Name**: web20appserver.database.windows.net
