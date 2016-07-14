@@ -33,6 +33,7 @@ In Web-Projekten in Eclipse werden Resourcen-Dateien wie *.js, *.css etc. nicht 
 
 ![](https://cloud.githubusercontent.com/assets/15142122/15277176/9250393a-1afc-11e6-8ff8-8cb178c29be7.PNG)
 
+
 ### HTTPS Configuration
 
 
