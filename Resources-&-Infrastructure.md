@@ -40,8 +40,23 @@ jdbc:sqlserver://web20appserver.database.windows.net:1433;database=Web20AppDatab
 
 ## User
 
+Der Username ist auch gleichzeitig euer Passwort.
+
 ![](https://cloud.githubusercontent.com/assets/15142122/16186783/bd0071d6-36cc-11e6-820a-0f8f62d0a70c.PNG)
 
-## Playlists
+Wir haben auch Testnutzer für das Sharing auf Facebook und Twitter angelegt:
 
-![](https://cloud.githubusercontent.com/assets/15142122/16186780/bccf0aba-36cc-11e6-83d6-5d2756701f78.PNG)
+### Facebook
+
+User: Max Muster
+Passwort: maxmusterfacebook
+
+### Twitter
+
+User: maxmuster18059
+Passwort: maxmustertwitter
+
+#### E-Mail
+
+User: maxmuster18059@web.de
+Passwort: maxmusterweb.de
