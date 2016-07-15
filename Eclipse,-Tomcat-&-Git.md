@@ -36,6 +36,22 @@ In Web-Projekten in Eclipse werden Resourcen-Dateien wie *.js, *.css etc. nicht 
 
 ### HTTPS Configuration
 
+Da unsere Webseite mit Nutzerinformationen, insbesondere auch Passwörtern, umgehen muss, haben wir uns entschieden, die Website via HTTPS (SSL/TLS) anzufragen. Dazu sind in unserer Toolchain (der Tomcat Server) weitere Anpassungen notwendig.
+
+#### 1. Zertifikat generieren
+
+Zunnächst benötigen ein Zertifikat und einen entsprechenden Schlüssel. Das JDK (oder auch die JRE) liefern ein Tool zur Generierung eines lokalen, privaten Schlüssels mit. Das _keytool.exe_ ist im Binary-Ordner im Installationspfad des JDK/JRE zu finden. Diese exe führt ihr am besten über eine Konsole mit Admistrator-Rechten mithilfe folgenden Befehls aus:
+
+
+
+Mit dem Pfad am Ende des Befehls gebt ihr an, wo die Key-Datei abgespeichert werden soll. Im obigen Beispiel wird eine Datei 'Web20AppKey' in meinen Nutzerordner abgelegt. 
+
+
+
+Nach Eingabe des Befehls müssen noch ein Passwort für den Schlüssel und einige Informationen angegeben werden. Da es sich hierbei um einen Test-Zertifikat für den Entwicklungszeitraum und Ausführen des Projekts auf dem lokalen Rechner handelt, müssen hier keine validen Eingaben gemacht werden ;) Am Ende wird nochmal ein Passwort gefordert. Hier könnt ihr einfach Enter drücken, um das selbe wie oben zu verwenden.
+
+#### 2. Server konfigurieren
+
 
 
 # Git Repository Setup in Eclipse
