@@ -42,11 +42,11 @@ Da unsere Webseite mit Nutzerinformationen, insbesondere auch Passwörtern, umge
 
 Zunnächst benötigen ein Zertifikat und einen entsprechenden Schlüssel. Das JDK (oder auch die JRE) liefern ein Tool zur Generierung eines lokalen, privaten Schlüssels mit. Das _keytool.exe_ ist im Binary-Ordner im Installationspfad des JDK/JRE zu finden. Diese exe führt ihr am besten über eine Konsole mit Admistrator-Rechten mithilfe folgenden Befehls aus:
 
-
+![](https://cloud.githubusercontent.com/assets/15142122/16874881/4ba1bc46-4a9c-11e6-8f15-7ea4599b103c.PNG)
 
 Mit dem Pfad am Ende des Befehls gebt ihr an, wo die Key-Datei abgespeichert werden soll. Im obigen Beispiel wird eine Datei _Web20AppKey_ in meinen Nutzerordner abgelegt. 
 
-
+![](https://cloud.githubusercontent.com/assets/15142122/16874882/4ba34016-4a9c-11e6-8b82-952807e95bab.PNG)
 
 Nach Eingabe des Befehls müssen noch ein Passwort für den Schlüssel und einige Informationen angegeben werden. Da es sich hierbei um einen Test-Zertifikat für den Entwicklungszeitraum und Ausführen des Projekts auf dem lokalen Rechner handelt, müssen hier keine validen Eingaben gemacht werden ;) Am Ende wird nochmal ein Passwort gefordert. Hier könnt ihr einfach Enter drücken, um das selbe wie oben zu verwenden.
 
