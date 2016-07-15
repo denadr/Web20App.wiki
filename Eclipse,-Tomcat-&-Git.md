@@ -44,7 +44,7 @@ Zunnächst benötigen ein Zertifikat und einen entsprechenden Schlüssel. Das JD
 
 
 
-Mit dem Pfad am Ende des Befehls gebt ihr an, wo die Key-Datei abgespeichert werden soll. Im obigen Beispiel wird eine Datei 'Web20AppKey' in meinen Nutzerordner abgelegt. 
+Mit dem Pfad am Ende des Befehls gebt ihr an, wo die Key-Datei abgespeichert werden soll. Im obigen Beispiel wird eine Datei _Web20AppKey_ in meinen Nutzerordner abgelegt. 
 
 
 
@@ -52,7 +52,7 @@ Nach Eingabe des Befehls müssen noch ein Passwort für den Schlüssel und einig
 
 #### 2. Server konfigurieren
 
-
+Jetzt muss nur noch der Server so konfiguriert werden, dass er HTTPS Anfragen entgegen nimmt und welches Zertifikat für den Aufbau der sicheren Verbindung verwendet werden soll. 
 
 # Git Repository Setup in Eclipse
 In Eclipse könnte ihr das Repository über Import einbinden:
