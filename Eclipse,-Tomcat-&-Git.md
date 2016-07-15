@@ -54,6 +54,10 @@ Nach Eingabe des Befehls müssen noch ein Passwort für den Schlüssel und einig
 
 Jetzt muss nur noch der Server so konfiguriert werden, dass er HTTPS Anfragen entgegen nimmt und welches Zertifikat für den Aufbau der sicheren Verbindung verwendet werden soll. 
 
+Dazu müsst ihr (z.B. über Eclipse im Projekt-Tree) eure _server.xml_ anpassen. Die Zeilen 77-79 müssen einkommentiert werden. Anschließend müssen noch der generierte Schlüssel und das dazugerhörige Passwort angegeben werden, welche für die HTTPS Verbindung verwendet werden sollen.
+
+![](https://cloud.githubusercontent.com/assets/15142122/16875254/c981b2e0-4a9e-11e6-80ce-8cd81d15be0b.PNG)
+
 # Git Repository Setup in Eclipse
 In Eclipse könnte ihr das Repository über Import einbinden:
 ![](https://cloud.githubusercontent.com/assets/15142122/15094273/ca11c42e-149e-11e6-9cbc-60a1bc5decda.png)
