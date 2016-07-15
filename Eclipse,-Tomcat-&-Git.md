@@ -54,7 +54,7 @@ Nach Eingabe des Befehls müssen noch ein Passwort für den Schlüssel und einig
 
 Jetzt muss nur noch der Server so konfiguriert werden, dass er HTTPS Anfragen entgegen nimmt und welches Zertifikat für den Aufbau der sicheren Verbindung verwendet werden soll. 
 
-Dazu müsst ihr (z.B. über Eclipse im Projekt-Tree) eure _server.xml_ anpassen. Die Zeilen 77-79 müssen einkommentiert werden. Anschließend müssen noch der generierte Schlüssel und das dazugerhörige Passwort angegeben werden, welche für die HTTPS Verbindung verwendet werden sollen.
+Dazu müsst ihr (z.B. über Eclipse im Projekt-Tree) eure _server.xml_ anpassen. Die Zeilen 77-79 müssen einkommentiert werden, indem ihr die Kommentar-Tags in den Zeilen 76 und 80 entfernt. Anschließend müssen noch der generierte Schlüssel und das dazugerhörige Passwort angegeben werden, welche für die HTTPS Verbindung verwendet werden sollen (hier in blau markiert).
 
 ![](https://cloud.githubusercontent.com/assets/15142122/16875254/c981b2e0-4a9e-11e6-80ce-8cd81d15be0b.PNG)
 
